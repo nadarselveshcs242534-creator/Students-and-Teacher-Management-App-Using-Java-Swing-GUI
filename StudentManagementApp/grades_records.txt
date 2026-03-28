@@ -1,0 +1,6 @@
+Student ID   | Name                      | Subject         | Grade
+--------------------------------------------------------------------
+1            | Shivam Mane               | Java            | B
+1            | Shivam Mane               | Java            | D
+2            | Mithresh                  | Java            | A
+3            | Siddhant Chalke           | Java            | F

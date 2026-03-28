@@ -1,0 +1,5 @@
+Student ID   | Name                      | Subject         | Status     | Date        
+-------------------------------------------------------------------------------------
+1            | Shivam Mane               | Java Programming | Absent     | 2025-10-02  
+2            | Mithresh                  | Java Programming | Present    | 2025-10-02  
+3            | Siddhant Chalke           | Java Programming | Absent     | 2025-10-02  
